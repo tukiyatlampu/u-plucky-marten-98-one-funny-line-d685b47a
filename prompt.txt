@@ -1,0 +1,9 @@
+Build prompt for make.fun bounty u-plucky-marten-98-one-funny-line-d685b47a ("One funny line", $2, free, deadline 2 Dec 2026 02:10 WIB).
+
+Gate from the kit (RULES.txt + competition.yaml): one line, 1 to 200 characters.
+
+Entry (119 chars): "My bank called about my $4.17 balance to ask if I was okay. I said no, and they offered me a loan to feel worse faster."
+
+Approach: a welfare check that turns into a sales pitch — the bank notices a $4.17 balance, asks if you're okay, and offers a loan to feel worse faster. Drafted 4 candidates, judged by gpt-6.1-sol as harsh critic: winner B, draft score 62/100 (honest: the bank premise is familiar; fix applied — added the distinctive $4.17 balance detail, keeping "feel worse faster" as the payoff).
+
+Package: main.ts (TypeScript, no type annotations) holds the line as a const, validates the gate, writes to $MAKEFUN_OUTPUT_DIR/entry.txt, reads back and requires a byte-identical match. Written fresh via write + edit (2 messages), run locally twice, exit 0, outputs byte-identical. README has the 3 live make.fun badges. Zero-fail QA, see TEST_RESULTS.md.
